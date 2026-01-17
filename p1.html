@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রফেশনাল বাংলা ওয়েবসাইট</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .card {
+            border: none;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">আমার লোগো</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">হোম</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">সেবা সমূহ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">যোগাযোগ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="display-3 fw-bold">নতুন কিছু শিখুন বাংলায়</h1>
+            <p class="lead">সহজ ভাষায় ওয়েব ডেভেলপমেন্ট এবং টেকনোলজি শিক্ষা।</p>
+            <a href="#" class="btn btn-primary btn-lg">শুরু করুন</a>
+        </div>
+    </header>
+
+    <section id="services" class="container my-5">
+        <h2 class="text-center mb-5">আমাদের বৈশিষ্ট্য</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <h3>সহজ কোডিং</h3>
+                    <p>খুব সহজে এইচটিএমএল এবং সিএসএস শিখুন।</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <h3>ভিডিও টিউটোরিয়াল</h3>
+                    <p>প্রতিটি টপিকের ওপর বিস্তারিত ভিডিও লেসন।</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <h3>সাপোর্ট গ্রুপ</h3>
+                    <p>যেকোনো সমস্যায় ২৪ ঘণ্টা সহায়তা।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-white py-5">
+        <div class="container" style="max-width: 600px;">
+            <h2 class="text-center mb-4">আমাদের মেসেজ পাঠান</h2>
+            <form>
+                <div class="mb-3">
+                    <label class="form-label">Mohammed Zamil </label>
+                    <input type="text" class="form-control" placeholder="নাম লিখুন">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">ইমেইল</label>
+                    <input type="email" class="form-control" placeholder="name@example.com">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">আপনার বার্তা</label>
+                    <textarea class="form-control" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-dark w-100">সাবমিট করুন</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p>&copy; ২০২৫ আপনার নাম | সকল অধিকার সংরক্ষিত।</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
